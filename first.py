@@ -1,0 +1,1 @@
+print("first element of the series")
